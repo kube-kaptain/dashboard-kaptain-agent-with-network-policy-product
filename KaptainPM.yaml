@@ -1,0 +1,15 @@
+apiVersion: kaptain.org/1.39
+kind: kubernetes-product-aggregate
+metadata:
+  description: "The dashboard agent together with the NetworkPolicy that admits it to workloads, as one product."
+
+spec:
+  layers:
+    - layerset-cluster-use-project:[1.1]
+  global:
+    release:
+      versioning:
+        maxParts: '2'
+  contents:
+    - dashboard-kaptain-agent:[1.1]
+    - dashboard-kaptain-agent-network-policy:[1.1]
