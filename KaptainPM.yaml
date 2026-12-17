@@ -11,5 +11,5 @@ spec:
       versioning:
         maxParts: '2'
   contents:
-    - dashboard-kaptain-agent:[1.1]
-    - dashboard-kaptain-agent-network-policy:[1.1]
+    - dashboard-kaptain-agent:[1.2,2.0)
+    - dashboard-kaptain-agent-network-policy:[1.1,2.0)
